@@ -1,0 +1,14 @@
+C:\Users\timcr\Documents\2026\code_cour\c#\ProjetFacturationConsole\ProjetFacturationConsole.App\bin\Debug\net10.0\ProjetFacturationConsole.App.exe
+C:\Users\timcr\Documents\2026\code_cour\c#\ProjetFacturationConsole\ProjetFacturationConsole.App\bin\Debug\net10.0\ProjetFacturationConsole.App.deps.json
+C:\Users\timcr\Documents\2026\code_cour\c#\ProjetFacturationConsole\ProjetFacturationConsole.App\bin\Debug\net10.0\ProjetFacturationConsole.App.runtimeconfig.json
+C:\Users\timcr\Documents\2026\code_cour\c#\ProjetFacturationConsole\ProjetFacturationConsole.App\bin\Debug\net10.0\ProjetFacturationConsole.App.dll
+C:\Users\timcr\Documents\2026\code_cour\c#\ProjetFacturationConsole\ProjetFacturationConsole.App\bin\Debug\net10.0\ProjetFacturationConsole.App.pdb
+C:\Users\timcr\Documents\2026\code_cour\c#\ProjetFacturationConsole\ProjetFacturationConsole.App\obj\Debug\net10.0\ProjetFacturationConsole.App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\timcr\Documents\2026\code_cour\c#\ProjetFacturationConsole\ProjetFacturationConsole.App\obj\Debug\net10.0\ProjetFacturationConsole.App.AssemblyInfoInputs.cache
+C:\Users\timcr\Documents\2026\code_cour\c#\ProjetFacturationConsole\ProjetFacturationConsole.App\obj\Debug\net10.0\ProjetFacturationConsole.App.AssemblyInfo.cs
+C:\Users\timcr\Documents\2026\code_cour\c#\ProjetFacturationConsole\ProjetFacturationConsole.App\obj\Debug\net10.0\ProjetFacturationConsole.App.csproj.CoreCompileInputs.cache
+C:\Users\timcr\Documents\2026\code_cour\c#\ProjetFacturationConsole\ProjetFacturationConsole.App\obj\Debug\net10.0\ProjetFacturationConsole.App.dll
+C:\Users\timcr\Documents\2026\code_cour\c#\ProjetFacturationConsole\ProjetFacturationConsole.App\obj\Debug\net10.0\refint\ProjetFacturationConsole.App.dll
+C:\Users\timcr\Documents\2026\code_cour\c#\ProjetFacturationConsole\ProjetFacturationConsole.App\obj\Debug\net10.0\ProjetFacturationConsole.App.pdb
+C:\Users\timcr\Documents\2026\code_cour\c#\ProjetFacturationConsole\ProjetFacturationConsole.App\obj\Debug\net10.0\ProjetFacturationConsole.App.genruntimeconfig.cache
+C:\Users\timcr\Documents\2026\code_cour\c#\ProjetFacturationConsole\ProjetFacturationConsole.App\obj\Debug\net10.0\ref\ProjetFacturationConsole.App.dll
